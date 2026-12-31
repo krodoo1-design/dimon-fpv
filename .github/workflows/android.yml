@@ -28,7 +28,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [34, 29]
+        api: [35, 34, 30]
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -41,7 +41,7 @@ jobs:
           arch: x86_64
           profile: pixel_4
           disable-animations: true
-          script: bash emu.sh
+          script: API=${{ matrix.api }} bash emu.sh
       - name: Результат
         if: always()
         run: |

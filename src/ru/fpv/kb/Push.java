@@ -185,6 +185,6 @@ public class Push extends Service {
     private PendingIntent open(String go, int id) { Intent i = new Intent(this, App.class).setAction("go" + id).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP); if (go.length() > 0) i.putExtra("go", go); return PendingIntent.getActivity(this, id, i, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE); }
     private void show(String ch, String tag, String title, String text, String go) {
         if (visible) return; int id = 2 + (tag.hashCode() & 0xffffff);
-        nm(this).notify(tag, id, new Notification.Builder(this, ch).setSmallIcon(icon()).setColor(0xff6fbf4f).setContentTitle(title).setContentText(text).setStyle(new Notification.BigTextStyle().bigText(text)).setContentIntent(open(go, id)).setAutoCancel(true).setShowWhen(true).setCategory(ch.equals("dm") || ch.equals("grp") ? Notification.CATEGORY_MESSAGE : Notification.CATEGORY_STATUS).build());
+        nm(this).notify(tag, id, new Notification.Builder(this, ch).setSmallIcon(icon()).setColor(0xff6fbf4f).setContentTitle(title).setContentText(text).setStyle(new Notification.BigTextStyle().bigText(text)).setContentIntent(open(go, id)).setGroup(tag).setAutoCancel(true).setShowWhen(true).setCategory(ch.equals("dm") || ch.equals("grp") ? Notification.CATEGORY_MESSAGE : Notification.CATEGORY_STATUS).build());
     }
 }

@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'; import { webcrypto } from 'node:crypto';
 const c = JSON.parse(readFileSync('ci.json')), S = webcrypto.subtle, what = process.argv[2], H = ['https://ntfy.sh', 'https://ntfy.adminforge.de', 'https://ntfy.hostux.net'], b = x => Buffer.from(x).toString('base64url');
-const post = async (t, o, hs = H) => console.log(what, (await Promise.allSettled(hs.map(h => fetch(h + '/' + c.r + '-' + t + '?firebase=no', { method: 'POST', body: JSON.stringify(o) }).then(r => r.status)))).map(x => x.value || String(x.reason)).join(' '));
+const post = async (t, o, hs = H) => console.log(what, (await Promise.allSettled(hs.map(h => fetch(h + '/' + c.r + (process.env.API || '') + '-' + t + '?firebase=no', { method: 'POST', body: JSON.stringify(o) }).then(r => r.status)))).map(x => x.value || String(x.reason)).join(' '));
 const sig = async (j, r) => b(await S.sign({ name: 'ECDSA', hash: 'SHA-256' }, await S.importKey('jwk', j, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']), Buffer.from('adm1|' + r.k + '|' + r.t + '|' + r.d)));
 const news = async (k, h, j) => { const t = Date.now(), r = { v: 3, k: 'n:' + k, t, d: JSON.stringify({ h, x: 'Занятие в 10:00', at: t }), p: c.k.p }; r.s = await sig(j, r); await post('adm', r); };
 if (what === 'dm') await post('dm', { v: 2, t: 'msg', f: 'FR0001', h: process.argv[3] || 'AAAA', i: b(webcrypto.getRandomValues(new Uint8Array(12))), c: 'x' });

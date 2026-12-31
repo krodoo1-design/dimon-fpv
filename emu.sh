@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # проверка на эмуляторе: запуск, приём, подделки, сон, перезагрузка
-P=ru.fpv.kb; O=out; mkdir -p $O; L() { echo "== $*" | tee -a $O/report.txt; }
+export API; P=ru.fpv.kb; O=out; mkdir -p $O; L() { echo "== $*" | tee -a $O/report.txt; }
 titles() { adb shell dumpsys notification --noredact | tr -d '\r' | awk '/NotificationRecord\(/{p=($0 ~ /ru.fpv.kb/)} p && /android.title=|android.text=/{print}' | sed 's/^ *//' | sort -u; }
 waitfor() { local t0=$(date +%s%N); for i in $(seq 1 ${2:-40}); do if titles | grep -q "$1"; then echo "есть «$1» через $(( ($(date +%s%N)-t0)/1000000 )) мс" | tee -a $O/report.txt; return 0; fi; sleep 0.3; done; echo "НЕТ «$1»" | tee -a $O/report.txt; return 1; }
 shot() { adb exec-out screencap -p > $O/$1.png; }
 adb wait-for-device; adb logcat -c; adb install -r test.apk | tee -a $O/report.txt
-adb shell pm grant $P android.permission.POST_NOTIFICATIONS; adb shell am start -W -n $P/.Main | tee -a $O/report.txt; sleep 14; shot app
+adb shell pm grant $P android.permission.POST_NOTIFICATIONS; adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n $P/.Main | tee -a $O/report.txt; sleep 14; shot app
 L служба; adb shell dumpsys activity services $P | grep -E "ServiceRecord|isForeground|types=" | tee -a $O/report.txt
 adb shell input keyevent KEYCODE_HOME; sleep 6
 L сообщение; node send.mjs dm A1 | tee -a $O/report.txt; waitfor "Новое сообщение"; node send.mjs dm A1; node send.mjs dm1 A2; waitfor "Новых сообщений: 2"
