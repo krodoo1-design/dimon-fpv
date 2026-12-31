@@ -1,16 +1,15 @@
 {
- "v": 43,
- "name": "5.0",
+ "v": 45,
+ "name": "5.1",
  "min": 38,
- "h": "3f0ddfc87e747a86ac69a48639b04f517c77f8b21ee2c5ea17e5773371b724f9",
- "size": 1701281,
+ "h": "97af442d8a7057be19de318a56bd0f9fdb739fc98696975f229a8a2767201241",
+ "size": 1741024,
  "apk": "",
  "news": [
-  "Запуск дрона: подключайте питание, делайте ARM и летайте стиками сами",
-  "Каждая ошибка сборки ведёт себя по-своему: дрон не включается, не взлетает, заваливается или взрывается",
-  "Проверка перед запуском собирается по шагам",
-  "Задание открывается по центру экрана",
-  "Знаки отличия рядом с аватаром"
+  "Видно, кто из друзей в сети и когда заходил последний раз",
+  "Кнопки «Жалобы» и «Предложения» под логотипом: сообщение уходит старшему",
+  "Вторая страница «Номера» в вопросах: все номера на одном экране"
  ],
- "sig": "RYot9+TaZQEUrmsg48TvbTTMx2fePB8yrmrmo8zezp5aRnR5tcq4Vq3okfgVYzHApTaFRKTKv156q0WAfmxk5ChY6lVHwWjU5VqnJOFbAzrw1xZxom//SEtJkwVZErJykX6fJ4HzmPRWaQwqIHwh0t1XYYhZxkug9oh8K8jEfgQEmkkkpuP0wdR4e9uAB081kLh/Y/r+zWm3rwRGJ+W3fwalZUnv3Y5epLY50f8fQ2zqKlbJ2nGdBw+zGcsC0l6wen90I/2ZuriIYUiYkhn4TEf7FTvhGFBRVH1d5VgHvWjYCt/d0E25dAdVFJSxz7vqVn/5NK5xzXcj15St/i0T5A=="
+ "sig": "EtZiMlqtztgVu5SVGVc89DY8bncZgDG5Or2UNvD6PwkyqXahLhiIO1L11rjf0xc0KqNoyeYjKi94GyYxWqNisChcKvNTZjFe4IxgglTGWLqWMQM8NmIfpGCL2KO9WJdoU/7blw+2QhXrDSgEvRjoV3CnkU8l0veU75QwvQjiCWfvmbvb++KTNmpD6oMd31ut3PIPns7qDj7+KnSpxl9S/tCUlOA6J3EYd08Wjh1BgcA1pREVbSaHjfzWh8Zii6V779q7QZ2T+GTMlLmFnLCtxNonB4gpZfFmkAk2OX6bcHIw/HPt8cyEY2VNhI9UfTDrutdzRyK1dGEQ/pysfdL/kQ==",
+ "ps": "Yo3iU+z9uuKDLOfrQYnAb5FePTbcI4zsl8gKPmEECjmUrlYbgdN6TrqFvN9THcIwr0Ab8a0vDwRaw1IsdKO+OwFWFrwmPK0Oiw0EZ/HbYnX21aTXkD5Jz0XO/rb5CsHjivvavDxPCEtlk43DNB1qzA5ZIQVyfNU5VftDEgprB7MoGgwzvLMy63sHM91JbaEaaihTd3965zYxiXkpBx6MnzmuPdfc7ZIK2MifrByFlabAQ/3zpyPmJwUfs4ukxv4uyV4r1KyJHLIZSGHpP1o/ysV9vBCzMA7uDe8OIFYPB/pFrUjkvbtbqvzKYrXwzsvInzh1aoBdgWxv3lLAGwgXbQ=="
 }
