@@ -1,12 +1,13 @@
 {
- "v": 39,
- "name": "4.6",
+ "v": 40,
+ "name": "4.7",
  "min": 38,
- "h": "dfd5bfb3fc9668f70b058e465e70a7dd7afefe20d99fe560cc567e71051418ab",
- "size": 354164,
+ "h": "a67dabd0cc2c5c2d61a429865ea03ef4486dc40c7b8267e4bff709db74e4b2e6",
+ "size": 468296,
  "apk": "",
  "news": [
-  "Пробное обновление: проверяем, что новые версии приходят сами"
+  "Позывной теперь уникальный: занять чужой нельзя",
+  "ID закреплён за вами. В кабинете появился код восстановления, сохраните его"
  ],
- "sig": "ElhYrOGzHeuYGL6QT7Xvz9agO/pxJ3ub+OWLhod3M0ibzQJqIS3E1UdZCmUZRrNmwee4IGCsdEYCOogpNH6v9AHeOES3jdUb003wYgJVYCuzJJljoD/k3/FPuLKD2lF0VvYWpnTEgnAKV4+z/fgH25wBDpzxe/fvpqUOhNjDWrdkUGvPTSyd0YGpfnSddz3rzdgKHsxGZDwYrcwdhItouSSeS+PL3oeH7wLyPg2MZhj7Zrdj39M74beeHX5fXfbH7e0yOLfx1cSZbxrWRAfU1n2htIruUo4PUvg36nAT/uxjBFX5x2QRGceGb9S7+jfme4BK/YfsElhW5BLXKOCGag=="
+ "sig": "RlsSfetLpS91JzICjTtWoWbwuiW4y53i7BSPsYojBpRp0U8IVFX6TH+dT7RHpyhY08tA3UrkQoejiCXUecIzoB0G7TfWEZz4M0YvDsupVO/sGyNJmw3NuOKix9gNxn4/ke+u1foiNzyqnXkVmO1L2JjPEfIoz4j7vcA28iV6GScrGSIpl7emDgJ6V8w5dBSEr+yecPizs6Awm45MEWAm2oKjGsaI5bK6p8Te8746K4v2+d89/jyJUt85aW6p14VvlRciYXWvwwNoOHLwTk8QYHHfCZJJPRx05eNJ/Wl4ngc+KUu67cSvuIuSpYl0E1YezjlKnjaYhSlOFStJXxkktg=="
 }
