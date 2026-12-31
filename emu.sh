@@ -9,8 +9,8 @@ for n in re.findall(r'<node [^>]*>',s):
 Y
 ); echo "нажатие «$1»: $XY" | tee -a $O/report.txt; [ -n "$XY" ] && adb shell input tap $XY; }
 adb wait-for-device; adb logcat -c
-L старая; adb install old.apk | tail -1 | tee -a $O/report.txt; adb shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n $P/.Main >/dev/null; sleep 16; tapt "Введите позывной"; sleep 1; adb shell input text Tester77; adb shell input keyevent 111; sleep 1; tapt "Войти"; sleep 7; tapt "Перейти к справочнику"; sleep 4; shot a_old
-adb shell am force-stop $P
-L новая поверх; adb install -r test.apk | tail -1 | tee -a $O/report.txt; adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n $P/.Main | grep -E "Status|Activity" | tee -a $O/report.txt; sleep 18; shot b_new; tapt "Понятно"; sleep 9; shot c_ask; tapt "Включить"; sleep 3; shot d_perm; tapt "Allow"; sleep 4; shot e_batt; tapt "Разрешить"; sleep 3; shot f_battsys; tapt "Allow"; sleep 3; shot g_done
+L старая; adb install old.apk | tail -1 | tee -a $O/report.txt; adb shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n $P/.Main >/dev/null; sleep 45; shot a_old; adb shell am force-stop $P
+L новая поверх; adb install -r test.apk | tail -1 | tee -a $O/report.txt; adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n $P/.Main | grep -E "Status|Activity" | tee -a $O/report.txt; sleep 22; shot b_new; for i in 1 2 3 4 5 6; do adb shell dumpsys window | grep -q "mCurrentFocus.*permission" && break; sleep 2; done; shot c_perm; tapt "Allow"; sleep 9; shot d_batt; tapt "Allow"; sleep 5; shot e_done
 L служба; adb shell dumpsys activity services $P | grep -E "ServiceRecord.*Push|isForeground" | cut -c1-90 | tee -a $O/report.txt; adb shell dumpsys deviceidle whitelist | grep $P | tee -a $O/report.txt; adb shell dumpsys package $P | grep -E "versionName|POST_NOTIF.*granted" | tee -a $O/report.txt
-L ошибки; adb logcat -d | grep -E "Uncaught|FATAL|AndroidRuntime: |VerifyError" | cut -c1-300 | head -20 | tee -a $O/report.txt; exit 0
+adb shell input keyevent KEYCODE_HOME; sleep 8; adb shell cmd statusbar expand-notifications; sleep 2; shot f_shade; adb shell cmd statusbar collapse; L сеть; adb shell dumpsys notification --noredact | grep -E "android.title" | sort -u | tee -a $O/report.txt
+L журнал; adb logcat -d | grep -E "CI>|FATAL|VerifyError|Uncaught" | grep -v JavaBinder | sed 's/.*CONSOLE([0-9]*)\] //' | cut -c1-260 | awk '!a[$0]++' | head -40 | tee -a $O/report.txt; exit 0
