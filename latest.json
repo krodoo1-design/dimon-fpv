@@ -1,13 +1,15 @@
 {
- "v": 40,
- "name": "4.7",
+ "v": 41,
+ "name": "4.8",
  "min": 38,
- "h": "a67dabd0cc2c5c2d61a429865ea03ef4486dc40c7b8267e4bff709db74e4b2e6",
- "size": 468296,
+ "h": "5c125f554cc48adbe28a9b69aaba3b6a7eddc3e0336982b9eb659c085a2bc901",
+ "size": 1260619,
  "apk": "",
  "news": [
-  "Позывной теперь уникальный: занять чужой нельзя",
-  "ID закреплён за вами. В кабинете появился код восстановления, сохраните его"
+  "Сборка дрона: у каждой детали картинка, размеры и объяснение, нажмите «i»",
+  "Распайка: видно, что за провод и куда его паять",
+  "Моторы: новый дрон сверху, винты раскручиваются в выбранную сторону",
+  "Приложение меньше грузит телефон при прокрутке"
  ],
- "sig": "RlsSfetLpS91JzICjTtWoWbwuiW4y53i7BSPsYojBpRp0U8IVFX6TH+dT7RHpyhY08tA3UrkQoejiCXUecIzoB0G7TfWEZz4M0YvDsupVO/sGyNJmw3NuOKix9gNxn4/ke+u1foiNzyqnXkVmO1L2JjPEfIoz4j7vcA28iV6GScrGSIpl7emDgJ6V8w5dBSEr+yecPizs6Awm45MEWAm2oKjGsaI5bK6p8Te8746K4v2+d89/jyJUt85aW6p14VvlRciYXWvwwNoOHLwTk8QYHHfCZJJPRx05eNJ/Wl4ngc+KUu67cSvuIuSpYl0E1YezjlKnjaYhSlOFStJXxkktg=="
+ "sig": "bCSKm/EGzcL8Xg1oOn4BlswTvij0Nzn694MX+/87O0YUhE8eQH/b7LgNThV3J9paEzvIQr/zVdf7WyB7rYG1dbWttI7vWI0dgqnJ+BneSmCcSrBdjLQXNcJSh9AT/EuXVZP7LE3QfH2fiwoQmtKhtcxu29ai26dJE1Z58Aa4yRIUKmTSLGKvcwiV5Va5N6cm4GUnkBpEAJ3Cv6DZ10fCifj5qGnJ5Ir5MSld+tEXGsw1ldI1BJKezUQ5/eFTz02SeWhcnbynHR1Vp1d29JnBP1EM//ZCZWBrOoOFVA2NtbOX5k+6Ajc2zARhNVOOI/FSXw/6/sqrPUH761wDeZ7KnQ=="
 }
