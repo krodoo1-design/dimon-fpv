@@ -1,15 +1,15 @@
 {
- "v": 41,
- "name": "4.8",
+ "v": 42,
+ "name": "4.9",
  "min": 38,
- "h": "5c125f554cc48adbe28a9b69aaba3b6a7eddc3e0336982b9eb659c085a2bc901",
- "size": 1260619,
+ "h": "da855b7e6c0591eea7d3618977917e5922e9a1e7804e423a2d684bc2b2841faa",
+ "size": 1396986,
  "apk": "",
  "news": [
-  "Сборка дрона: у каждой детали картинка, размеры и объяснение, нажмите «i»",
-  "Распайка: видно, что за провод и куда его паять",
-  "Моторы: новый дрон сверху, винты раскручиваются в выбранную сторону",
-  "Приложение меньше грузит телефон при прокрутке"
+  "Новый раздел «Новости»",
+  "Моторы: дрон взлетает, если всё верно, а при ошибке его тянет вбок",
+  "Сборка закрывается только крестиком и спрашивает подтверждение",
+  "Администратор видит позывной, результаты и знаки. Подробнее: настройки, «О приложении и данных»"
  ],
- "sig": "bCSKm/EGzcL8Xg1oOn4BlswTvij0Nzn694MX+/87O0YUhE8eQH/b7LgNThV3J9paEzvIQr/zVdf7WyB7rYG1dbWttI7vWI0dgqnJ+BneSmCcSrBdjLQXNcJSh9AT/EuXVZP7LE3QfH2fiwoQmtKhtcxu29ai26dJE1Z58Aa4yRIUKmTSLGKvcwiV5Va5N6cm4GUnkBpEAJ3Cv6DZ10fCifj5qGnJ5Ir5MSld+tEXGsw1ldI1BJKezUQ5/eFTz02SeWhcnbynHR1Vp1d29JnBP1EM//ZCZWBrOoOFVA2NtbOX5k+6Ajc2zARhNVOOI/FSXw/6/sqrPUH761wDeZ7KnQ=="
+ "sig": "a8AoYZI1aPX7Te7UlA8VmHul3wGAHxkSVNI+hq7Gr/sSHQg/H+9rnATHlpQzXC9Fd/5eUIUprtDckL/O/lJc+Y5hwmAiZtZJ8la8DZDmoRZXNv/8BnOeCUQWjjmMr4DvG1M+n3/epZ3rW4C8ZOUul+Uxkl9VIQOjdvju44rPUJaJ8fAdMJljkbSpA+CDFJ0nVa2QGoSGiu1TOghLSu3yNaCm9KuY3OESRy+8TAU8XteGPC9b+W7ZWUwTCyyHVwTcTeFqMoE/QM316PDLVsszFdi9zmS1upBfYowwftJS3eMz+1C8Q8W4Otz70aKB6/FHNfv4WaU1n0s5h5f6bxoQgg=="
 }
