@@ -4,7 +4,7 @@ tapt() { adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; adb pull /sdc
 import re,sys
 s=open('/tmp/u.xml',encoding='utf8').read()
 for n in re.findall(r'<node [^>]*>',s):
-    if sys.argv[1] in (re.search(r'text="([^"]*)"',n) or [0,''])[1] or sys.argv[1] in (re.search(r'content-desc="([^"]*)"',n) or [0,''])[1] or ('hint="%s'%sys.argv[1]) in n:
+    if (re.search(r' text="([^"]*)"',n) or [0,''])[1].lower()==sys.argv[1].lower():
         m=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',n);print((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2);break
 Y
 ); echo "нажатие «$1»: $XY" | tee -a $O/report.txt; [ -n "$XY" ] && adb shell input tap $XY; }
