@@ -21,3 +21,30 @@ jobs:
           cd out && git init -q -b android-out && git config user.name ci && git config user.email ci@users.noreply.github.com
           git config http.https://github.com/.extraheader "$(git -C .. config --get http.https://github.com/.extraheader)"
           git add -A && git commit -qm "build ${{ github.sha }}" && git push -q -f "$(git -C .. remote get-url origin)" android-out
+  emulator:
+    if: ${{ contains(github.event.head_commit.message, '[test]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [34, 29]
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_4
+          disable-animations: true
+          script: bash emu.sh
+      - name: Результат
+        if: always()
+        run: |
+          mkdir -p out && cd out && git init -q -b android-test-${{ matrix.api }} && git config user.name ci && git config user.email ci@users.noreply.github.com
+          git config http.https://github.com/.extraheader "$(git -C .. config --get http.https://github.com/.extraheader)"
+          echo "${{ github.sha }}" > sha.txt; git add -A && git commit -qm "test ${{ github.sha }}" && git push -q -f "$(git -C .. remote get-url origin)" android-test-${{ matrix.api }}

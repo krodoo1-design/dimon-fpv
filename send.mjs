@@ -1,0 +1,15 @@
+import { readFileSync } from 'node:fs'; import { webcrypto } from 'node:crypto';
+const c = JSON.parse(readFileSync('ci.json')), S = webcrypto.subtle, what = process.argv[2], H = ['https://ntfy.sh', 'https://ntfy.adminforge.de', 'https://ntfy.hostux.net'], b = x => Buffer.from(x).toString('base64url');
+const post = async (t, o, hs = H) => console.log(what, (await Promise.allSettled(hs.map(h => fetch(h + '/' + c.r + '-' + t + '?firebase=no', { method: 'POST', body: JSON.stringify(o) }).then(r => r.status)))).map(x => x.value || String(x.reason)).join(' '));
+const sig = async (j, r) => b(await S.sign({ name: 'ECDSA', hash: 'SHA-256' }, await S.importKey('jwk', j, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']), Buffer.from('adm1|' + r.k + '|' + r.t + '|' + r.d)));
+const news = async (k, h, j) => { const t = Date.now(), r = { v: 3, k: 'n:' + k, t, d: JSON.stringify({ h, x: 'Занятие в 10:00', at: t }), p: c.k.p }; r.s = await sig(j, r); await post('adm', r); };
+if (what === 'dm') await post('dm', { v: 2, t: 'msg', f: 'FR0001', h: process.argv[3] || 'AAAA', i: b(webcrypto.getRandomValues(new Uint8Array(12))), c: 'x' });
+if (what === 'dm1') await post('dm', { v: 2, t: 'msg', f: 'FR0001', h: process.argv[3], i: 'z', c: 'x' }, H.slice(1, 2));
+if (what === 'stranger') await post('dm', { v: 2, t: 'msg', f: 'XX9999', h: 'S1', i: 'q', c: 'x' });
+if (what === 'service') await post('dm', { v: 2, t: 'msg', f: 'FR0001', i: 'w', c: 'x' });
+if (what === 'grp') await post('g', { v: 2, t: 'grp', f: 'FR0001', g: 'GG', h: 'G1', i: 'e', c: 'x', m: {} });
+if (what === 'news') await news('good' + (process.argv[3] || ''), 'Проверка новости ' + (process.argv[3] || ''), c.k.j);
+if (what === 'fake') await news('evil', 'ПОДДЕЛКА', c.k.j2);
+if (what === 'upd') await post('adm', { v: 4, t: 'upd', b: 45, n: '5.1', s: c.ps });
+if (what === 'updfake') await post('adm', { v: 4, t: 'upd', b: 77, n: '7.7', s: c.ps });
+if (what === 'fb') await post('fb', { v: 3, t: 'fb', q: 'bug', p: 'p', n: 1 });
