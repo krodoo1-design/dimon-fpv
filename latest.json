@@ -1,15 +1,16 @@
 {
- "v": 42,
- "name": "4.9",
+ "v": 43,
+ "name": "5.0",
  "min": 38,
- "h": "da855b7e6c0591eea7d3618977917e5922e9a1e7804e423a2d684bc2b2841faa",
- "size": 1396986,
+ "h": "3f0ddfc87e747a86ac69a48639b04f517c77f8b21ee2c5ea17e5773371b724f9",
+ "size": 1701281,
  "apk": "",
  "news": [
-  "Новый раздел «Новости»",
-  "Моторы: дрон взлетает, если всё верно, а при ошибке его тянет вбок",
-  "Сборка закрывается только крестиком и спрашивает подтверждение",
-  "Администратор видит позывной, результаты и знаки. Подробнее: настройки, «О приложении и данных»"
+  "Запуск дрона: подключайте питание, делайте ARM и летайте стиками сами",
+  "Каждая ошибка сборки ведёт себя по-своему: дрон не включается, не взлетает, заваливается или взрывается",
+  "Проверка перед запуском собирается по шагам",
+  "Задание открывается по центру экрана",
+  "Знаки отличия рядом с аватаром"
  ],
- "sig": "a8AoYZI1aPX7Te7UlA8VmHul3wGAHxkSVNI+hq7Gr/sSHQg/H+9rnATHlpQzXC9Fd/5eUIUprtDckL/O/lJc+Y5hwmAiZtZJ8la8DZDmoRZXNv/8BnOeCUQWjjmMr4DvG1M+n3/epZ3rW4C8ZOUul+Uxkl9VIQOjdvju44rPUJaJ8fAdMJljkbSpA+CDFJ0nVa2QGoSGiu1TOghLSu3yNaCm9KuY3OESRy+8TAU8XteGPC9b+W7ZWUwTCyyHVwTcTeFqMoE/QM316PDLVsszFdi9zmS1upBfYowwftJS3eMz+1C8Q8W4Otz70aKB6/FHNfv4WaU1n0s5h5f6bxoQgg=="
+ "sig": "RYot9+TaZQEUrmsg48TvbTTMx2fePB8yrmrmo8zezp5aRnR5tcq4Vq3okfgVYzHApTaFRKTKv156q0WAfmxk5ChY6lVHwWjU5VqnJOFbAzrw1xZxom//SEtJkwVZErJykX6fJ4HzmPRWaQwqIHwh0t1XYYhZxkug9oh8K8jEfgQEmkkkpuP0wdR4e9uAB081kLh/Y/r+zWm3rwRGJ+W3fwalZUnv3Y5epLY50f8fQ2zqKlbJ2nGdBw+zGcsC0l6wen90I/2ZuriIYUiYkhn4TEf7FTvhGFBRVH1d5VgHvWjYCt/d0E25dAdVFJSxz7vqVn/5NK5xzXcj15St/i0T5A=="
 }
