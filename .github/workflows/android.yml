@@ -1,0 +1,23 @@
+name: Сборка уведомлений
+on:
+  push:
+    branches: [android]
+permissions:
+  contents: write
+jobs:
+  build:
+    if: ${{ !contains(github.event.head_commit.message, '[test]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Компиляция
+        run: |
+          mkdir -p out cls; set -o pipefail
+          BT=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1); AJ=$(ls $ANDROID_HOME/platforms/android-3[4-6]/android.jar | head -1); echo "$BT $AJ" | tee out/log.txt
+          (javac --release 8 -encoding UTF-8 -Xlint:-options -cp "$AJ" -d cls $(find src stub -name '*.java') && rm cls/ru/fpv/kb/Main.class && $BT/d8 --release --min-api 26 --lib "$AJ" --classpath cls --output out $(find cls -name '*.class') && $BT/dexdump -f out/classes.dex | head -40) 2>&1 | tee -a out/log.txt || true
+      - name: Результат
+        run: |
+          cd out && git init -q -b android-out && git config user.name ci && git config user.email ci@users.noreply.github.com
+          git config http.https://github.com/.extraheader "$(git -C .. config --get http.https://github.com/.extraheader)"
+          git add -A && git commit -qm "build ${{ github.sha }}" && git push -q -f "$(git -C .. remote get-url origin)" android-out
