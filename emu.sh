@@ -8,7 +8,7 @@ for n in re.findall(r'<node [^>]*>',s):
         m=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',n);print((int(m[1])+int(m[3]))//2,(int(m[2])+int(m[4]))//2);break
 Y
 ); echo "нажатие «$1»: $XY" | tee -a $O/report.txt; [ -n "$XY" ] && adb shell input tap $XY; }
-adb wait-for-device; adb logcat -c
+adb wait-for-device; adb shell settings put global hide_error_dialogs 1; sleep 40; adb logcat -c
 L старая; adb install old.apk | tail -1 | tee -a $O/report.txt; adb shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n $P/.Main >/dev/null; sleep 45; shot a_old; adb shell am force-stop $P
 L новая поверх; adb install -r test.apk | tail -1 | tee -a $O/report.txt; adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n $P/.Main | grep -E "Status|Activity" | tee -a $O/report.txt; sleep 22; shot b_new; for i in 1 2 3 4 5 6; do adb shell dumpsys window | grep -q "mCurrentFocus.*permission" && break; sleep 2; done; shot c_perm; tapt "Allow"; sleep 9; shot d_batt; tapt "Allow"; sleep 5; shot e_done
 L служба; adb shell dumpsys activity services $P | grep -E "ServiceRecord.*Push|isForeground" | cut -c1-90 | tee -a $O/report.txt; adb shell dumpsys deviceidle whitelist | grep $P | tee -a $O/report.txt; adb shell dumpsys package $P | grep -E "versionName|POST_NOTIF.*granted" | tee -a $O/report.txt
