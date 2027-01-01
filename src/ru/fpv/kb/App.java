@@ -56,6 +56,7 @@ public class App extends Main implements DownloadListener {
                 Insets s = i.getInsets(WindowInsets.Type.systemBars()), c = i.getInsets(WindowInsets.Type.displayCutout()); kb = i.getInsets(WindowInsets.Type.ime()).bottom;
                 t = Math.max(s.top, c.top); b = Math.max(s.bottom, c.bottom); l = s.left; r = s.right;
             } else {
+                WindowInsets q = x.getRootWindowInsets(); if (q != null) i = q; // до Android 11 часть отступов по дороге съедает само окно
                 t = i.getSystemWindowInsetTop(); b = i.getStableInsetBottom(); l = i.getSystemWindowInsetLeft(); r = i.getSystemWindowInsetRight(); int z = i.getSystemWindowInsetBottom(); kb = z > b + 80 * getResources().getDisplayMetrics().density ? z : 0; if (full) b = Math.min(b, z);
             }
             if (kb > 0) b = 0;
