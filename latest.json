@@ -1,15 +1,13 @@
 {
- "v": 45,
- "name": "5.1",
+ "v": 47,
+ "name": "5.2",
  "min": 38,
- "h": "97af442d8a7057be19de318a56bd0f9fdb739fc98696975f229a8a2767201241",
- "size": 1741024,
+ "h": "6109ce8f68dad3584a64f1e7a8d71690c58e522d5dfb7adae7cd791d02765af6",
+ "size": 2544927,
  "apk": "",
  "news": [
-  "Видно, кто из друзей в сети и когда заходил последний раз",
-  "Кнопки «Жалобы» и «Предложения» под логотипом: сообщение уходит старшему",
-  "Вторая страница «Номера» в вопросах: все номера на одном экране"
+  "35 новых аватарок. Сменить можно в кабинете: нажмите на свой аватар"
  ],
- "sig": "EtZiMlqtztgVu5SVGVc89DY8bncZgDG5Or2UNvD6PwkyqXahLhiIO1L11rjf0xc0KqNoyeYjKi94GyYxWqNisChcKvNTZjFe4IxgglTGWLqWMQM8NmIfpGCL2KO9WJdoU/7blw+2QhXrDSgEvRjoV3CnkU8l0veU75QwvQjiCWfvmbvb++KTNmpD6oMd31ut3PIPns7qDj7+KnSpxl9S/tCUlOA6J3EYd08Wjh1BgcA1pREVbSaHjfzWh8Zii6V779q7QZ2T+GTMlLmFnLCtxNonB4gpZfFmkAk2OX6bcHIw/HPt8cyEY2VNhI9UfTDrutdzRyK1dGEQ/pysfdL/kQ==",
- "ps": "Yo3iU+z9uuKDLOfrQYnAb5FePTbcI4zsl8gKPmEECjmUrlYbgdN6TrqFvN9THcIwr0Ab8a0vDwRaw1IsdKO+OwFWFrwmPK0Oiw0EZ/HbYnX21aTXkD5Jz0XO/rb5CsHjivvavDxPCEtlk43DNB1qzA5ZIQVyfNU5VftDEgprB7MoGgwzvLMy63sHM91JbaEaaihTd3965zYxiXkpBx6MnzmuPdfc7ZIK2MifrByFlabAQ/3zpyPmJwUfs4ukxv4uyV4r1KyJHLIZSGHpP1o/ysV9vBCzMA7uDe8OIFYPB/pFrUjkvbtbqvzKYrXwzsvInzh1aoBdgWxv3lLAGwgXbQ=="
+ "sig": "df9YxuW3UAh08wuQPPTfrjr2EAjCHxfhxIGKITfndP6u9QKdOyKUFZVWmGLHpsHoFN8sVAvI8tycLZ5kwzh4kmh9+3jzpwHuI6/utDLedOKD5SL5QjdTFMO4dqo5P6FXBCqSsbfVRY0d+18p2/TTGfURjOD7/zxresxlxSj+YijnNTaUcxNwBwFir/ZoOxoG7jUxQwZcHxIcE7/CSbGhaD9SrJDpvpTtmo6yfQp7vJaMLflGos4RiLNiYLah1EZO/BYiEjov7gTGFE/yWZdCUO8gXdnCYrivT3kyHAscWeRGSIvBZ5qWra1AVHJZex3fWAgBrbk6zVanrPv2q5Ij1A==",
+ "ps": "jIvhpz95HpBhv5CPfEUXYRiaxMAWIz2aC6NsCIsCVcxRVYbRFQOUK/2ha0Boq1a6h7bGYkrUTrTSMfQtHdKGxcavUq2fP38jCuG96HMNp4qlshAJHG7GSL5szGLd6MJ+Mtpos0NfAJ6kHjQaVbJivx9zNTxu59suJggRhMYUPEyecAXJBwXcJDCldiQ/uxDzFGQ3FBNbYrBuATrg4fJ9Xoz3WJIGqAfBScSp6kz0OXvMbMW6GG1S/H7hysuZMzUTGbrszonj/ZSlcxhD2IIX5x06PPRtrls1KbN4JpXJ0xfZrpD24e/Px4YYOa0OVLUUYx1WutC89/hlpiQw1LLwtQ=="
 }
