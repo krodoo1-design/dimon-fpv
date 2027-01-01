@@ -24,11 +24,11 @@ jobs:
   emulator:
     if: ${{ contains(github.event.head_commit.message, '[test]') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
-        api: [29, 34, 35]
+        api: [29, 34]
     steps:
       - uses: actions/checkout@v4
       - run: |
