@@ -24,11 +24,11 @@ jobs:
   emulator:
     if: ${{ contains(github.event.head_commit.message, '[test]') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 12
     strategy:
       fail-fast: false
       matrix:
-        api: [29, 34]
+        api: [30, 33, 34]
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -41,6 +41,7 @@ jobs:
           arch: x86_64
           profile: pixel_4
           disable-animations: true
+          emulator-options: -no-window -no-snapshot -noaudio -no-boot-anim -gpu ${{ matrix.api == 34 && 'swangle_indirect' || 'swiftshader_indirect' }}
           script: API=${{ matrix.api }} bash emu.sh
       - name: Результат
         if: always()
