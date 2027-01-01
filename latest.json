@@ -1,15 +1,15 @@
 {
- "v": 49,
- "name": "5.4",
+ "v": 50,
+ "name": "5.5",
  "min": 38,
- "h": "e27d8306a698fc92b42abaee08fb6626ebf56f870cd10ad7f30672a85af14e3a",
- "size": 2571927,
+ "h": "388f6d63dbc1466b035004506e67437b55558c734ffef91018229bd2bfdbb8c7",
+ "size": 2578379,
  "apk": "",
  "news": [
-  "Кабинет стал удобнее: видно, что написали друзья и что вы не прочитали",
-  "Связь теперь одним значком в углу кабинета",
-  "Настройки короче и проще"
+  "Номера вопросов откликаются на нажатие",
+  "Удерживайте вопрос, чтобы открыть меню",
+  "Исправлены ошибки"
  ],
- "sig": "eXLbqvkCCII8kcduK1lDfO4xh23T363TC5BhO2Q/mYNiN4PhVAIXdUpsm8rikOleHdCWme/rpx/Todd5+Y802Ten+EmUfvpdwrAnEw1Cw7uloDB9OcSfssC0IXpS4BIT7Kq3ImNdkBvOIQUvz1+NOK9qjhyqrbyyiLY2gGlUi8rOEDxriHOgzemYu1unzD32DjGZy7cc6YbabV6mg1a4c8MwZwf5CJDHUXZrYqqcYHA5U+pBu/SRhn8k1Gbgh32OodXeAtTBqtXxaQ9ELHr2JL1cexbNWhaCoDUtupGdfPfI7c+jyntxru+RGyuSaMcgZaT31iOqAdwSQ30F1MEV7A==",
- "ps": "Adw5meJDVWj6Drur+4FiOBlU0KumrzH/08cWP9DliAymNzjZgTw+r3ffOiiqvN9AU+leYM3DZnZm7wQkoaevpDd8iWUs45qNF3BEBw5j2V8hlirIlxVAOhIZUEUllBoM4HlHvx1zi5CL7wwuBo471MLqTqhPZbFI7MgUCT8Y2qcVtJrB4/ob7l9gcA/5MTIOLQ4+MirfD+0JxzNoKIS4Ff06sn+S/aLsDGEHIAazZYtd4ZA/pjCIZzjPV13+tNV+XmwVi5RGZ04rubBpaB+v3/EW52oDsOF9ObYRo9lRMMBoAmXXBLbJC2LFpgeMiiBY0cJTNgK+8AmSRcFypVEjQQ=="
+ "sig": "XgeDOVKn0wRRsR405yw48eTwXBqGR6ymTvAP15S68zB3KGA79mN0WfxKvQH/CbJoKOKD19wzvODVBxhk+OaOY93BNItgCdeM1olcxHTzMHDwGDoY8L+P5zlFwQ5LsE4sztaEieINxDL+AHdtK+ou1UX24FA58jHqYVpMd3Z7Z3StskNHk/5kISkN+/U7qPrmIBSJANyWz1L8VcC7G5l0Zwk1/G6h1H7kGMYmrBNh5E7vUJBTCkGSjl9w9NfXs/HTVMhKczJEc4Fa3SA9Vs8OqMu0etOmYj14szTITRuTG9adfh0BfU8cD//Qvkg2FNib7EzFnYsRU7+EhhCuQBw80g==",
+ "ps": "cwVCHOX6PDhHukrXG5BDjVaNJDaXX8upnR2blCmB61ZztHrG0GpJyfpQg6fIf92mjyiHxBBAIze3bVcyDbjVUYD5cK2r2/9n1eQURlI81efik73Sp1fK5TzB/jeMlZYsFnMAI78PWM4/2weUGSgXBNP8wYYZjm5kb4JvrOKvWKFIR0SDZSFTBIjGGosw7gg1Cebxzq59U9fIy5OJwFKo6r2/06REW4sLhfe6laQ0jxXzQdG2XRwTLYutaS1mgD2JyyWfWFCfSGjHYcdjJ1ndHrUmowQYG4r6qsEboH2StHKVKC8hgL41LolElQ9lVA39IvfE9O5KkfWzpmwxKgANaA=="
 }
