@@ -23,7 +23,7 @@ import org.json.JSONObject;
 
 /** Окно приложения: добавляет к исходному Main вибрацию, сохранение жетона и мост уведомлений. */
 public class App extends Main implements DownloadListener {
-    static final int NATIVE = 45;
+    static final int NATIVE = 50;
     private String go = "";
 
     @Override public void setContentView(View v) {
@@ -31,7 +31,7 @@ public class App extends Main implements DownloadListener {
         w.setDownloadListener(this);
         w.addJavascriptInterface(this, "Hap");
         w.addJavascriptInterface(new Bridge(), "Ntf");
-        w.getSettings().setUserAgentString("DimON_FPV/5.1 (Android WebView; ru.fpv.kb)");
+        w.getSettings().setUserAgentString("DimON_FPV/5.5 (Android WebView; ru.fpv.kb)");
     }
 
     @Override protected void onCreate(Bundle b) { take(getIntent()); super.onCreate(b); }
@@ -105,6 +105,9 @@ public class App extends Main implements DownloadListener {
 
         /** Куда перейти после нажатия на уведомление. Читается один раз. */
         @JavascriptInterface public String go() { String s = go; go = ""; return s; }
+
+        /** Вопрос на экран блокировки. Ответ: ok, perm (нет разрешения) или err. */
+        @JavascriptInterface public String lock(int num, String q, String a, int sec) { try { return Push.lock(App.this, num, q, a, sec); } catch (Throwable t) { Push.note(App.this, t); return "err"; } }
 
         /** Где веб-часть остановилась, чтобы фон не повторял уже показанное. */
         @JavascriptInterface public void mark(String json) { try { Push.mark(App.this, json); } catch (Throwable t) { Push.note(App.this, t); } }

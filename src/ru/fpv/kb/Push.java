@@ -69,7 +69,7 @@ public class Push extends Service {
     }
     static void screen(Context c, boolean on) {
         visible = on; kick();
-        if (on) { NotificationManager n = nm(c); for (android.service.notification.StatusBarNotification s : n.getActiveNotifications()) if (s.getId() != 1) n.cancel(s.getTag(), s.getId()); Push p = self; if (p != null) synchronized (p.count) { p.count.clear(); } }
+        if (on) { NotificationManager n = nm(c); for (android.service.notification.StatusBarNotification s : n.getActiveNotifications()) if (s.getId() != 1 && !"lock".equals(s.getTag())) n.cancel(s.getTag(), s.getId()); Push p = self; if (p != null) synchronized (p.count) { p.count.clear(); } }
     }
     static void kick() {
         final Push p = self; synchronized (LOCK) { epoch++; LOCK.notifyAll(); }
@@ -104,7 +104,7 @@ public class Push extends Service {
         if (net != null) try { ((ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE)).unregisterNetworkCallback(net); } catch (Throwable t) { /* не страшно */ }
         super.onDestroy();
     }
-    private static void channel(NotificationManager n, String id, String name, int imp) { NotificationChannel c = new NotificationChannel(id, name, imp); if (imp < 3) c.setShowBadge(false); else c.enableVibration(true); n.createNotificationChannel(c); }
+    private static void channel(NotificationManager n, String id, String name, int imp) { NotificationChannel c = new NotificationChannel(id, name, imp); if (imp < 3) c.setShowBadge(false); else if (id.equals("lock")) { c.setSound(null, null); c.enableVibration(false); c.setShowBadge(false); c.setLockscreenVisibility(Notification.VISIBILITY_PUBLIC); } else c.enableVibration(true); n.createNotificationChannel(c); }
 
     /* ---------- соединение ---------- */
     private void loop(int i) {
@@ -181,10 +181,22 @@ public class Push extends Service {
     static boolean rsa(String t, String sig) { try { Signature z = Signature.getInstance("SHA256withRSA"); z.initVerify(KeyFactory.getInstance("RSA").generatePublic(new X509EncodedKeySpec(Base64.decode(KEY, 0)))); z.update(t.getBytes("UTF-8")); return z.verify(Base64.decode(sig, 0)); } catch (Exception e) { return false; } }
 
     /* ---------- показ ---------- */
-    private static Bitmap pic; private Icon icon() { try { if (pic == null) { InputStream s = getAssets().open("ntf.png"); pic = BitmapFactory.decodeStream(s); s.close(); } if (pic != null) return Icon.createWithBitmap(pic); } catch (Exception e) { note(this, e); } return Icon.createWithResource("android", android.R.drawable.stat_notify_chat); }
-    private PendingIntent open(String go, int id) { Intent i = new Intent(this, App.class).setAction("go" + id).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP); if (go.length() > 0) i.putExtra("go", go); return PendingIntent.getActivity(this, id, i, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE); }
+    private static Bitmap pic; private Icon icon() { return icon(this); }
+    private static Icon icon(Context c) { try { if (pic == null) { InputStream s = c.getAssets().open("ntf.png"); pic = BitmapFactory.decodeStream(s); s.close(); } if (pic != null) return Icon.createWithBitmap(pic); } catch (Exception e) { note(c, e); } return Icon.createWithResource("android", android.R.drawable.stat_notify_chat); }
+    private PendingIntent open(String go, int id) { return open(this, go, id); }
+    private static PendingIntent open(Context c, String go, int id) { Intent i = new Intent(c, App.class).setAction("go" + id).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP); if (go.length() > 0) i.putExtra("go", go); return PendingIntent.getActivity(c, id, i, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE); }
     private void show(String ch, String tag, String title, String text, String go) {
         if (visible) return; int id = 2 + (tag.hashCode() & 0xffffff);
         nm(this).notify(tag, id, new Notification.Builder(this, ch).setSmallIcon(icon()).setColor(0xff6fbf4f).setContentTitle(title).setContentText(text).setStyle(new Notification.BigTextStyle().bigText(text)).setContentIntent(open(go, id)).setGroup(tag).setAutoCancel(true).setShowWhen(true).setCategory(ch.equals("dm") || ch.equals("grp") ? Notification.CATEGORY_MESSAGE : Notification.CATEGORY_STATUS).build());
+    }
+
+    /* ---------- вопрос на экране блокировки: сам исчезает через sec секунд ---------- */
+    static String lock(Context c, int num, String q, String a, int sec) {
+        NotificationManager n = nm(c); channel(n, "lock", "Вопрос на экране блокировки", NotificationManager.IMPORTANCE_DEFAULT);
+        if (!n.areNotificationsEnabled() || n.getNotificationChannel("lock").getImportance() == NotificationManager.IMPORTANCE_NONE) return "perm";
+        long ms = Math.max(5, Math.min(sec, 600)) * 1000L; String t = q + "\n\n" + a; if (t.length() > 1000) t = t.substring(0, 999) + "…";
+        n.notify("lock", 3, new Notification.Builder(c, "lock").setSmallIcon(icon(c)).setColor(0xff6fbf4f).setContentTitle("Вопрос " + num).setContentText(q).setStyle(new Notification.BigTextStyle().setBigContentTitle("Вопрос " + num).bigText(t))
+            .setVisibility(Notification.VISIBILITY_PUBLIC).setTimeoutAfter(ms).setShowWhen(true).setWhen(System.currentTimeMillis() + ms).setUsesChronometer(true).setChronometerCountDown(true).setOnlyAlertOnce(true).setCategory(Notification.CATEGORY_REMINDER).setContentIntent(open(c, "q:" + num, 3)).build());
+        return "ok";
     }
 }
