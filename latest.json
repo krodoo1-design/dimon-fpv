@@ -1,13 +1,15 @@
 {
- "v": 48,
- "name": "5.3",
+ "v": 49,
+ "name": "5.4",
  "min": 38,
- "h": "214e4b3f1c819ae9840f2d0d01954da5495703ab9399573e8839394c5f11df75",
- "size": 2542899,
+ "h": "e27d8306a698fc92b42abaee08fb6626ebf56f870cd10ad7f30672a85af14e3a",
+ "size": 2571927,
  "apk": "",
  "news": [
-  "Новая игра «Последний деп»: вкладка «Тесты», кнопка «Пиздошиться»"
+  "Кабинет стал удобнее: видно, что написали друзья и что вы не прочитали",
+  "Связь теперь одним значком в углу кабинета",
+  "Настройки короче и проще"
  ],
- "sig": "clAAo62EnVJvlHea751rDdzGu5PtCMwgkHAqTJIfkeZ4TjoVsePMeNh55s4+Cx24TsAXAKqSEFGDqI5TfUFT9+oT4zueTLIz6BUlEsg6zA9jleSBjrAxPXyXkFQsSA2UNi/MNKRHwyRKUvxjD9IAqBnnp/jHXRVjeiBDJ3Va29mpZ4oPHr7q1b6uH/ir6okZxagkMnz9kb6Kbn+k3O1turZEF4CoUQgdkPIY01rY98J2reCm+aN+WZpQmHNYHD+ZfV9jffUxqRQUqIPuO6xcGc71vRATZ4YOJPjD3aJmwcaNAqwjGN8Jk4rYCrlFQOkHwMyq6IyRHCSgB6R4XFXPog==",
- "ps": "PbQYTxhPHOAXEj/9YOP7HEo4UjjPKPiHbFVFU2A+iiO3oZdlnCUYB59xgrUd3H2ZGHALzQhYUfCAKbKzM53S6j3nqkO96/AcKg88C4LMQKRzk2uxUGgP/ftxtZwW/loRQhkGpVhANLsscnoGilHkFxEgY9YE2nyDXdUEWkE3u8cZcj1EsffPsatHEltIVmsHKetE+qZEgDyVdPylDYWL5uSHZKDAhRiA4rieb9DfhGIBqVxchC3HYgFy5oZusdDADnr3zpG9u8qMuOhLbl82x1xfzXdpcHCuUNTNqx0wMjISW8xEhA0WsE4CLe4i0kH4toT16yeSr0+7q8kndwmuGA=="
+ "sig": "eXLbqvkCCII8kcduK1lDfO4xh23T363TC5BhO2Q/mYNiN4PhVAIXdUpsm8rikOleHdCWme/rpx/Todd5+Y802Ten+EmUfvpdwrAnEw1Cw7uloDB9OcSfssC0IXpS4BIT7Kq3ImNdkBvOIQUvz1+NOK9qjhyqrbyyiLY2gGlUi8rOEDxriHOgzemYu1unzD32DjGZy7cc6YbabV6mg1a4c8MwZwf5CJDHUXZrYqqcYHA5U+pBu/SRhn8k1Gbgh32OodXeAtTBqtXxaQ9ELHr2JL1cexbNWhaCoDUtupGdfPfI7c+jyntxru+RGyuSaMcgZaT31iOqAdwSQ30F1MEV7A==",
+ "ps": "Adw5meJDVWj6Drur+4FiOBlU0KumrzH/08cWP9DliAymNzjZgTw+r3ffOiiqvN9AU+leYM3DZnZm7wQkoaevpDd8iWUs45qNF3BEBw5j2V8hlirIlxVAOhIZUEUllBoM4HlHvx1zi5CL7wwuBo471MLqTqhPZbFI7MgUCT8Y2qcVtJrB4/ob7l9gcA/5MTIOLQ4+MirfD+0JxzNoKIS4Ff06sn+S/aLsDGEHIAazZYtd4ZA/pjCIZzjPV13+tNV+XmwVi5RGZ04rubBpaB+v3/EW52oDsOF9ObYRo9lRMMBoAmXXBLbJC2LFpgeMiiBY0cJTNgK+8AmSRcFypVEjQQ=="
 }
