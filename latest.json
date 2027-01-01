@@ -1,15 +1,15 @@
 {
- "v": 50,
- "name": "5.5",
+ "v": 51,
+ "name": "5.6",
  "min": 38,
- "h": "388f6d63dbc1466b035004506e67437b55558c734ffef91018229bd2bfdbb8c7",
- "size": 2578379,
+ "h": "4673a7de7a5d99d046e2add9cad92bfdafd88165630bbe84869ea1a8f683cecd",
+ "size": 2685897,
  "apk": "",
  "news": [
-  "Номера вопросов откликаются на нажатие",
-  "Удерживайте вопрос, чтобы открыть меню",
+  "Приложение быстрее запускается и плавнее работает",
+  "Ответы и окна открываются без рывков",
   "Исправлены ошибки"
  ],
- "sig": "XgeDOVKn0wRRsR405yw48eTwXBqGR6ymTvAP15S68zB3KGA79mN0WfxKvQH/CbJoKOKD19wzvODVBxhk+OaOY93BNItgCdeM1olcxHTzMHDwGDoY8L+P5zlFwQ5LsE4sztaEieINxDL+AHdtK+ou1UX24FA58jHqYVpMd3Z7Z3StskNHk/5kISkN+/U7qPrmIBSJANyWz1L8VcC7G5l0Zwk1/G6h1H7kGMYmrBNh5E7vUJBTCkGSjl9w9NfXs/HTVMhKczJEc4Fa3SA9Vs8OqMu0etOmYj14szTITRuTG9adfh0BfU8cD//Qvkg2FNib7EzFnYsRU7+EhhCuQBw80g==",
- "ps": "cwVCHOX6PDhHukrXG5BDjVaNJDaXX8upnR2blCmB61ZztHrG0GpJyfpQg6fIf92mjyiHxBBAIze3bVcyDbjVUYD5cK2r2/9n1eQURlI81efik73Sp1fK5TzB/jeMlZYsFnMAI78PWM4/2weUGSgXBNP8wYYZjm5kb4JvrOKvWKFIR0SDZSFTBIjGGosw7gg1Cebxzq59U9fIy5OJwFKo6r2/06REW4sLhfe6laQ0jxXzQdG2XRwTLYutaS1mgD2JyyWfWFCfSGjHYcdjJ1ndHrUmowQYG4r6qsEboH2StHKVKC8hgL41LolElQ9lVA39IvfE9O5KkfWzpmwxKgANaA=="
+ "sig": "fjyyDYloOIanyKNzqWc0t7L7mmk+azwbAo582J+DLTzNr2ztP0233i726VUmYq3cpkZo69TSufV5xNadAQp/cclEuIRKQCVpFPxnSr01s6q056eaxwCECfEZaAqIFyScWvjjeF0btfBszO9YnOSsN2WWQZivmfUub6TOHaSECFtCvkX+Xti8knAyzqCQeaxS4n8zo/NTGUjUqD6r7fdYLVs6Or6CNPT87W+ca0TSA84ltihuDWn4hois7t9X42OpCb5sTIN7HuVCznpaniGXo17urLLRjSiYb+Cycrp9estbrHdrhIYBgy6Bg2hHk/CwtbqUAvnACW01pzTuK15y4w==",
+ "ps": "IPoXQWAo+FaYVm0cKyN48/nRkY/dnuUoGH7PkhPd5AmqGGxgiz7Cb5zCi74Pd/PSJ/SNIOYskQiuOFZEWRLjNDIbFkfAE3YRLq0NrZqjhvQl4B6LyJAveEyqyi9JWXKMI2GUzVxulr6RKOhF4jB+1nSKQvMbJWCxZNPwBaWow7eNYBcQuNgYjOawN/NF6iRn7HhATS54tlbaZNiR//20pOXkVRJOOtscxicfthyZGdWIyHvn4oOD7z3l7AYZLnvoiPXAN+JAidDiZ8AMj3ufBdwYIolxvvzvqxwGsiZ4xFuZyauu4SOpuPbGSk+QtQexCUF5JHN6NuvEEuZTVXP9Zw=="
 }
