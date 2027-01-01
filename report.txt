@@ -1,0 +1,21 @@
+Success
+Status: ok
+== нет шага вход
+  mShowRequested=true mShowExplicitlyRequested=true mShowForced=false mInputShown=true
+== журнал
+"CI> ins 30,48 st 30px окно 393x830", source: file:///android_asset/zz.js (2)
+"CI> шаг вопросы", source: file:///android_asset/zz.js (2)
+"CI> шаг карта", source: file:///android_asset/zz.js (2)
+"CI> ОШИБКА Script error.", source: file:///android_asset/zz.js (2)
+"CI> шаг кабинет", source: file:///android_asset/zz.js (2)
+"CI> шаг день", source: file:///android_asset/zz.js (2)
+"CI> шаг клавиатура 830", source: file:///android_asset/zz.js (2)
+01-01 14:06:48.982  6792  6792 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 14:06:48.988  6792  6792 I AndroidRuntime: Using default boot image
+01-01 14:06:48.988  6792  6792 I AndroidRuntime: Leaving lock profiling enabled
+01-01 14:06:49.129  6792  6792 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 14:06:49.153  6792  6792 D AndroidRuntime: Shutting down VM
+"CI> высота с клавиатурой 532 ins 30,0", source: file:///android_asset/zz.js (2)
+"CI> шаг игра", source: file:///android_asset/zz.js (2)
+"CI> игра 393x830 ins 30,48", source: file:///android_asset/zz.js (2)
+"CI> шаг после игры 830 ins 30,48", source: file:///android_asset/zz.js (2)
