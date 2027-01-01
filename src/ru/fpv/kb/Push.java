@@ -196,8 +196,7 @@ public class Push extends Service {
         if (!n.areNotificationsEnabled() || n.getNotificationChannel("lock").getImportance() == NotificationManager.IMPORTANCE_NONE) return "perm";
         long ms = Math.max(5, Math.min(sec, 600)) * 1000L; String t = q + "\n\n" + a; if (t.length() > 1000) t = t.substring(0, 999) + "…";
         n.notify("lock", 3, new Notification.Builder(c, "lock").setSmallIcon(icon(c)).setColor(0xff6fbf4f).setContentTitle("Вопрос " + num).setContentText(q).setStyle(new Notification.BigTextStyle().setBigContentTitle("Вопрос " + num).bigText(t))
-            .setVisibility(Notification.VISIBILITY_PUBLIC).setTimeoutAfter(ms).setShowWhen(true).setWhen(System.currentTimeMillis() + ms).setUsesChronometer(true).setChronometerCountDown(true).setOnlyAlertOnce(true).setCategory(Notification.CATEGORY_REMINDER).setContentIntent(open(c, "q:" + num, 3))
-            .addAction(new Notification.Action.Builder(icon(c), "Закрыть", PendingIntent.getBroadcast(c, 3, new Intent(c, Boot.class).setAction(Boot.OFF), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE)).build()).build());
+            .setVisibility(Notification.VISIBILITY_PUBLIC).setTimeoutAfter(ms).setShowWhen(true).setWhen(System.currentTimeMillis() + ms).setUsesChronometer(true).setChronometerCountDown(true).setOnlyAlertOnce(true).setCategory(Notification.CATEGORY_REMINDER).setContentIntent(open(c, "q:" + num, 3)).build());
         return "ok";
     }
 }
