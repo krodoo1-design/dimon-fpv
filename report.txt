@@ -1,0 +1,29 @@
+Success
+Status: ok
+TotalTime: 3773
+== память
+        TOTAL    56692    27664     3796     5334   181920    36305    25881     6007
+            Graphics:        0                              0
+           TOTAL PSS:    56692            TOTAL RSS:   181920       TOTAL SWAP PSS:     5334
+== журнал
+01-02 15:47:56.810  4227  4227 I Choreographer: Skipped 34 frames!  The application may be doing too much work on its main thread.
+01-02 15:47:57.408  4227  4227 I Choreographer: Skipped 35 frames!  The application may be doing too much work on its main thread.
+01-02 15:47:58.442   835   881 I Choreographer: Skipped 41 frames!  The application may be doing too much work on its main thread.
+01-02 15:47:58.543  1099  1099 I Choreographer: Skipped 40 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:01.536  4227  4227 I Choreographer: Skipped 53 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:02.755  4227  4227 I Choreographer: Skipped 72 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:06.063  4227  4227 I Choreographer: Skipped 196 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:14.570  1535  1535 I Choreographer: Skipped 35 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:15.903  1535  1535 I Choreographer: Skipped 77 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:17.668  4227  4227 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+Total frames rendered: 113
+Janky frames: 113 (100.00%)
+Janky frames (legacy): 62 (54.87%)
+50th percentile: 109ms
+90th percentile: 700ms
+95th percentile: 1150ms
+99th percentile: 3800ms
+50th gpu percentile: 4950ms
+90th gpu percentile: 4950ms
+95th gpu percentile: 4950ms
+99th gpu percentile: 4950ms
