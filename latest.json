@@ -1,13 +1,13 @@
 {
- "v": 55,
- "name": "6.0",
+ "v": 56,
+ "name": "6.1",
  "min": 38,
- "h": "23585a620abf2637c6daba6ab92ed9dde7cde378d85c92249c0b9dc032933458",
- "size": 2821592,
+ "h": "381e5d59647971e80af55278097d42e24adfee2f50e22376d27dac9b8c149e55",
+ "size": 2820603,
  "apk": "",
  "news": [
-  "Окна с ответами закрываются намного плавнее"
+  "Раздел «Термины»: короткие определения и примеры простыми словами"
  ],
- "sig": "HoaAl4WDAyrExVMSaMcehECenDzF2DiCN93EWCiWEPtcPap0PNR9xku8mRDKmYK7ajyJ//Ym62FTD7Jy6yhkIrhbtHUBARdZlHAjUCkIpgCVY8c5/Auz+9OYsfXjMQpSbDNJscm9B01kjkFgAo4y2V5wut27K/tIeHCdpacnNo4hQNqOVX59oJJGkIr2h9ZKtd8k7570FYaNTJQ4VU4MfTetX8uLp3P+wTAQOz3Kc7it5GZ+nRWaM/aKicBoQU4SE+WHPPwjGwA/xcR+iPuJSI8depLNxV/TceT7jHNTp5hLpsWpjMI9wQbolmXNAVhiNivnDpj0aM//ePMDRD6jnA==",
- "ps": "EeAmFbTSKw7JlNY6ewov1f4+nFsfwTPnQfavC9ixSQZmRGKye5wEbKoAFQXxUfpXvza2r04AYrXcZKHCPwpX9YDXn7XnWSP3PCpQehm2GB6t26fPpXxg7S54KP8F39GpgHZe4BT/gyUe29LsSmdHHfJ76/Ztbj+GOKTn/S0atvvzjYsWtZsONssYcwAAEMJL4YIYw1o8tt6C9CZMrRksdjGZ6d6ycnsZ8b4V0pk+OeKjV2Ad2HURNVTmQsFXhc2CPCX10kgBspFpylCaqHVdEjiPcp1h3XJOhY7b2P3kuEu7ytSfD8VbKaZwBQHtFQAB6Xe6YQtJ6tfasUTjipwlOg=="
+ "sig": "SUWT+ZZVwsat+m0/C+RUWFjYmFKwjkCQc3/EIZXozwLn5cP3o6epoVgm6XcipT8aTHl8pzZKCHdax+XI5Cj9DGE5U1NMwkdoIkHXjJLzutDKoA5RMl0iInxdnb3sn5pd5d3lU3xjZ2ci+LpsybQGdZBDsOIN6SgLChQaiNpFmPB2cT40UoavwPsXHXez7hT9IzSudJEm+k4+O+/Cu5+45WFVfO7J3vQfw9IISr4XCCLhuwyjdcOdZfzJORCJtycHQBi+g2W6sZo308ImwPK2TMw8Hu1DWxwFrW3S9oyC+9TDez0eV8/S9Qt0hB7FcpmiQIyYAR7m/JVg4TsnFAWgxQ==",
+ "ps": "Icy7y6QiiHoWV1ujDfdXh1507Lvt5bSP0FkLbtTM4+epLHDGwSgkosLfEND2T86PTRwRuoijgGEfL+DVLaZAagYXhbo2ObmeoF5uezDEHnrI1TEgVfv15H91DLoF8r9dJSek2GSN0B61gIxB7sVfm86w+DtAWgn39h4pWOtrJHV05hycbsSaNLGWSvXGjyPdcpU/wbJgXXrc7WMQq/3HWTnBMhmTzc+byt6q5HalH9j7NJGtO1iuYvCDWK47nJl3S/daamuua9fiUMJ31yoPrVzX31jVRmpK8GIBTvq67gswlHRG/BNYH/SPuy5w0xIXUpub1EGujAqL6JjlGlh1JA=="
 }
