@@ -156,13 +156,13 @@ public class Push extends Service {
                 String h = e.optString("h"), gid = "g:" + e.optString("g"); if (off.optBoolean("grp") || h.length() == 0 || !gid.equals(kind) || !fresh(f + h)) return; JSONObject g = c.getJSONObject("groups").optJSONObject(gid); if (g == null) return;
                 String who = g.getJSONObject("m").optString(f); if (who.length() == 0) return; int n = add(gid); show("grp", gid, g.optString("n"), who + (n > 1 ? " и другие. Новых сообщений: " + n : " написал в беседу"), "chat:" + gid);
             } else if (v == 3 && kind.equals("adm")) {
-                String k = e.optString("k"); boolean nw = k.startsWith("n:"), let = k.equals("l:" + c.optString("oh")); if (!nw && !let || Math.abs(time * 1000 - e.optLong("t")) > 600000 || !signed(e, c)) return;
-                JSONObject x = new JSONObject(e.getString("d")); if (let) { if (fresh(k + e.optLong("t"))) show("dm", "let", "Сообщение от старшего", "Откройте приложение, чтобы прочитать", "home"); return; }
-                if (off.optBoolean("news") || x.has("del") || Math.abs(e.optLong("t") - x.optLong("at")) > 600000 || !fresh(k)) return; show("news", k, "Новость: " + clean(x.optString("h"), 90), clean(x.optString("x"), 220), "news");
+                String k = e.optString("k"); boolean imp = k.startsWith("w:"), nw = imp || k.startsWith("n:"), let = k.equals("l:" + c.optString("oh")); if (!nw && !let || Math.abs(time * 1000 - e.optLong("t")) > 600000 || !signed(e, c)) return;
+                JSONObject x = new JSONObject(e.getString("d")); if (let) { if (fresh(k + e.optLong("t"))) show("dm", "let", "Вам сообщение", "Откройте приложение, чтобы прочитать", "home"); return; }
+                if (off.optBoolean("news") || x.has("del") || Math.abs(e.optLong("t") - x.optLong("at")) > 600000 || !fresh(k)) return; show("news", k, (imp ? "Срочно: " : "Новость: ") + clean(x.optString("h"), 90), clean(x.optString("x"), 220), imp ? "home" : "news");
             } else if (v == 4 && kind.equals("adm") && e.optString("t").equals("upd")) {
                 int b = e.optInt("b"); String n = clean(e.optString("n"), 12); if (off.optBoolean("upd") || b <= c.optInt("build") || !rsa("upd|" + b + "|" + n, e.optString("s")) || !fresh("upd" + b)) return; show("upd", "upd", "Вышло обновление " + n, "Откройте приложение, оно скачается само", "upd");
             } else if (v == 3 && kind.equals("fb")) { // сами тексты зашифрованы; чтобы не засыпали, не чаще раза в минуту
-                if (off.optBoolean("fb") || !e.optString("t").equals("fb") || !fresh("fb" + e.optString("p") + e.optString("n"))) return; Long was = quiet.get("fb"); if (was != null && time - was < 60) return; quiet.put("fb", time); boolean bug = e.optString("q").equals("bug"); show("fb", "fb", bug ? "Новая жалоба" : "Новое предложение", "Откройте панель старшего, чтобы прочитать", "fb:" + (bug ? "bug" : "idea"));
+                if (off.optBoolean("fb") || !e.optString("t").equals("fb") || !fresh("fb" + e.optString("p") + e.optString("n"))) return; Long was = quiet.get("fb"); if (was != null && time - was < 60) return; quiet.put("fb", time); boolean bug = e.optString("q").equals("bug"); show("fb", "fb", bug ? "Новая жалоба" : "Новое предложение", "Откройте панель управления, чтобы прочитать", "fb:" + (bug ? "bug" : "idea"));
             }
         } finally { if (wl.isHeld()) wl.release(); }
     }
