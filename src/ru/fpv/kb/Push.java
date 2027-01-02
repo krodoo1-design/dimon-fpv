@@ -87,7 +87,7 @@ public class Push extends Service {
         channel(n, "upd", "Обновления приложения", NotificationManager.IMPORTANCE_HIGH);
         channel(n, "fb", "Жалобы и предложения", NotificationManager.IMPORTANCE_HIGH);
         channel(n, "conn", "Постоянная связь", NotificationManager.IMPORTANCE_MIN);
-        startForeground(1, new Notification.Builder(this, "conn").setSmallIcon(icon()).setColor(0xff6fbf4f).setContentTitle("ДимON FPV на связи").setContentText("Жду сообщения, новости и обновления").setContentIntent(open("", 1)).setOngoing(true).setShowWhen(false).build());
+        startForeground(1, new Notification.Builder(this, "conn").setSmallIcon(icon()).setColor(0xff6fbf4f).setContentTitle("УТЦ на связи").setContentText("Жду сообщения, новости и обновления").setContentIntent(open("", 1)).setOngoing(true).setShowWhen(false).build());
         running = true;
         for (String s : pref(this).getString("seen", "").split("\n")) if (s.length() > 0) seen.add(s);
         for (int i = 0; i < 3; i++) { final int k = i; new Thread(new Runnable() { public void run() { loop(k); } }, "push" + i).start(); }

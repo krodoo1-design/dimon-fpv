@@ -38,7 +38,7 @@ public class App extends Main implements DownloadListener {
         w.setDownloadListener(this);
         w.addJavascriptInterface(this, "Hap");
         w.addJavascriptInterface(new Bridge(), "Ntf");
-        w.getSettings().setUserAgentString("DimON_FPV/5.6 (Android WebView; ru.fpv.kb)");
+        w.getSettings().setUserAgentString("DimON_FPV/6.3 (Android WebView; ru.fpv.kb)");
         try { edge(v); } catch (Throwable t) { Push.note(this, t); }
     }
 
