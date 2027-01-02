@@ -1,15 +1,16 @@
 {
- "v": 58,
- "name": "6.3",
+ "v": 59,
+ "name": "6.4",
  "min": 38,
- "h": "c18b016c67a1687fea243b26cbfe9808396be818c7f5a496dacab9d5644032a4",
- "size": 3250083,
+ "h": "31a4640a7fd94eb8319ff1178d312dee90165b330c745214115f9b33631f2085",
+ "size": 3527208,
  "apk": "",
  "news": [
-  "Новая эмблема и название: УТЦ. Эмблема собирается при входе",
-  "Фото в новостях доходят надёжнее и не пропадают",
-  "Старший может сбросить ожидание пароля в карточке курсанта"
+  "Экран загрузки с эмблемой УТЦ, сборка эмблемы быстрее и по всей шапке",
+  "Новый зимний дизайн: снежный лес, лёд и снег на карточках",
+  "Важные сообщения открываются отдельным окном",
+  "Можно поставить новый значок и название «УТЦ» на экран телефона"
  ],
- "sig": "aYUKfgvFuTfqNJK8N3pdGSqWqxot6z7Q4iJ6gEhvJdrFMr/5aMCiXEjoWusG3pIhhkVDMKUPKJbU05K2GfhbYPTYNjkvu01AloxUp6zsaz4fQoPkOo09DPsk94QYj4MPd4lZ5IJhkH+yjnhvvFbCHFCjnA3G0ND1PKb6+h5+epRd67F5jxfZdPPpZnX+V7SOjCAUsqq9HM07XTMVm9TQsT1tTmpsou5fk+ooe9ECBBEh2JMDI+sjSj8gli1ZuexOwXW3DonWkI4RPSX7wS0ORGQaIV29eGjqI26P9tCLpWnZMfh84C9GbnhFKADcHSVqzqFDyAJRa83JWeWLRpkNdA==",
- "ps": "AvPnJqo/2+g5Bil5XCaJeBXE97o1tbJ3HVgHbevuH9sgJBw/m0XBIxMZsatLPBDIPkWvtttRiq/XhhJJ5fUOi/j1HY1VDmTkRwp6SiuCHroy7oSDLvy/1k6C+NKDNrpRW1C4Q9OEm7zxLLWP+R3em1xJ5599XfGAQERSF2698QUlZfSssLryDs1RvN+ag8UkEMc4PiigQAb4exk9wcc9KBzdrLBN6omVBG2Vqt5Fc5XNHg5IKu1B8b0pd7rvpqq2pQNBrlGZlXR2Du5cu+T/uBj7cJy1FCNqeo8zb0MD0235soMcNH7H23HY6zB6z+l8pel6EVADKfPdfAqa0Jo7bw=="
+ "sig": "hbAU86VAjTLSq7Do/S7L41GNJXFFJOim8KpZaqLe7U4jum8FZRlmsTZ0x4KZJ8hKz0sIfWAwVXsX661I+k+fHwxljeAb5bZpZJDxWQJiJBkX6DUqMlijgAObP1YfPyzaJjHNqtww/Ab+8BAmxjdRLNXwO4cZ6g5cVimNqkAqpP5DrzX/Y92j19agm1MFE3t7jYB3bkn5P7gniiS9nX+Ju40jlwOtXOiRcgYiw8BUNAUf6APIPS2VjtppDy1AUDOSHAYDYHqz6u0hmeHg+zf4GbmB8mfFgHvDBzcsygIeAgi89vkcf2uw8RvSYBePB1PzNSJU+wyF22ztApGAjAw1YQ==",
+ "ps": "E3MFweLFT9v30dzvBJ7I2e+kxqMjDCfLiSgr8OKLY8Y5sxv+5BZFGZauoon+Fav16rwQ/Zl0E+mg03wnQa/4Run035p+jgCwd/w5XWWEGCPHLSmvx0kZIWGILQOx0usfh8GKXdiyeVbM5hYxDZbiN9PPSkGPL2iGVVC7XgpDwlEFK1LrJXW9/fIbudD9vlJ2nvm0aj1uRet/nD84flCdObx5qH0EA2B6hYCeZO/hQFDPbcylwDyp0Tvru6JZUPCukzwrG50TxXseUV+9TatN7RF5wS0m07FpXPShGJVb2OI3V7gM8bcniAD3oPWYaYGz/VS181LBct/mvnevp3nRdw=="
 }
