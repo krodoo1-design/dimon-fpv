@@ -1,0 +1,43 @@
+/usr/local/lib/android/sdk/build-tools/37.0.0 /usr/local/lib/android/sdk/platforms/android-34/android.jar
+Note: src/ru/fpv/kb/App.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Processing 'out/classes.dex'...
+Opened 'out/classes.dex', DEX version '038'
+DEX file header:
+magic               : 'dex\n038\0'
+checksum            : 02bee6e4
+signature           : 2d59...36fe
+file_size           : 33068
+header_size         : 112
+link_size           : 0
+link_off            : 0 (0x000000)
+string_ids_size     : 601
+string_ids_off      : 112 (0x000070)
+type_ids_size       : 120
+type_ids_off        : 2516 (0x0009d4)
+proto_ids_size      : 170
+proto_ids_off       : 2996 (0x000bb4)
+field_ids_size      : 52
+field_ids_off       : 5036 (0x0013ac)
+method_ids_size     : 340
+method_ids_off      : 5452 (0x00154c)
+class_defs_size     : 14
+class_defs_off      : 8172 (0x001fec)
+data_size           : 24448
+data_off            : 8620 (0x0021ac)
+
+Class #0            -
+  Class descriptor  : 'Lru/fpv/kb/App$1;'
+  Access flags      : 0x0000 ()
+  Superclass        : 'Ljava/lang/Object;'
+  Interfaces        -
+    #0              : 'Landroid/view/View$OnApplyWindowInsetsListener;'
+  Static fields     -
+  Instance fields   -
+    #0              : (in Lru/fpv/kb/App$1;)
+      name          : 'this$0'
+      type          : 'Lru/fpv/kb/App;'
+      access        : 0x1010 (FINAL SYNTHETIC)
+  Direct methods    -
+    #0              : (in Lru/fpv/kb/App$1;)
+      name          : '<init>'
