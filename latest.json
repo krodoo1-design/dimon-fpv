@@ -1,13 +1,13 @@
 {
- "v": 54,
- "name": "5.9",
+ "v": 55,
+ "name": "6.0",
  "min": 38,
- "h": "ed40b696cc7ee1234c0ba0089707f0f6c0b55137a4eabd6277f5e2ef55c45acb",
- "size": 2820296,
+ "h": "23585a620abf2637c6daba6ab92ed9dde7cde378d85c92249c0b9dc032933458",
+ "size": 2821592,
  "apk": "",
  "news": [
-  "Новый раздел «Простыми словами»: все 66 ответов на понятных примерах"
+  "Окна с ответами закрываются намного плавнее"
  ],
- "sig": "NYQ8a4c2HvCtPkspJb3OWuwAM8GcQAm4eKvVHgAqKf+H8qTfS2ZrqDNt8q4LoKNCVeJ9qWJWnnBtIDfoKsQVGGHKEJq+u/YBwxM/IgDWCmyC0hkwvOpN0Y3UYg8Icb6p/Tpy+2Mxbng9PNVAsLxSzGcYtuBHp7JDD8tij+R3a54xK+/k+KSyYvnpRXXoF84iorAmLU+Ded85ETqQofa8HvH0d4G6adWoyL09NfVztmJt+ZsLm8Pkjbl+7wIi2JIRL1N0lRe6Vn6ijL/vnktWA1IeOop7tQgRKlXkvui73grC91IBAoC9t6745Myn2rN8wIEpYGnkMXij3PEY4Z5zZw==",
- "ps": "Tkyx+nHEGWzVEGlf3a2uNbGUzqJZgotM7yjEDBvh538G7mn2bZN9nDa8nIzcsAJZia8r6YNS7MdrM1YRn9T5rNk2DIoIG4vZwcAUb8lUexW1BqGs4YrkxzfV/oSJ+QLOvBUplKyhQOg4f9BHotZTMrfK9TaXwRkSbO6L+dhobbTfshtWV0C53OhOAMN4MQObd2+CMsWNsASn/xowWQEVWaSC06Mba24jgPAmHavl38olg+nvOmQ0ow/11q9aZyu6SZ8zusBNzFzewsMk+iCxVWH6VIh6XL2oABLlVpObjE/U1hX6KCnbuLagRE6Yt338AKOSk0RqXSz+Dz+U2DkHZQ=="
+ "sig": "HoaAl4WDAyrExVMSaMcehECenDzF2DiCN93EWCiWEPtcPap0PNR9xku8mRDKmYK7ajyJ//Ym62FTD7Jy6yhkIrhbtHUBARdZlHAjUCkIpgCVY8c5/Auz+9OYsfXjMQpSbDNJscm9B01kjkFgAo4y2V5wut27K/tIeHCdpacnNo4hQNqOVX59oJJGkIr2h9ZKtd8k7570FYaNTJQ4VU4MfTetX8uLp3P+wTAQOz3Kc7it5GZ+nRWaM/aKicBoQU4SE+WHPPwjGwA/xcR+iPuJSI8depLNxV/TceT7jHNTp5hLpsWpjMI9wQbolmXNAVhiNivnDpj0aM//ePMDRD6jnA==",
+ "ps": "EeAmFbTSKw7JlNY6ewov1f4+nFsfwTPnQfavC9ixSQZmRGKye5wEbKoAFQXxUfpXvza2r04AYrXcZKHCPwpX9YDXn7XnWSP3PCpQehm2GB6t26fPpXxg7S54KP8F39GpgHZe4BT/gyUe29LsSmdHHfJ76/Ztbj+GOKTn/S0atvvzjYsWtZsONssYcwAAEMJL4YIYw1o8tt6C9CZMrRksdjGZ6d6ycnsZ8b4V0pk+OeKjV2Ad2HURNVTmQsFXhc2CPCX10kgBspFpylCaqHVdEjiPcp1h3XJOhY7b2P3kuEu7ytSfD8VbKaZwBQHtFQAB6Xe6YQtJ6tfasUTjipwlOg=="
 }
