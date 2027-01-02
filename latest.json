@@ -1,16 +1,15 @@
 {
- "v": 57,
- "name": "6.2",
+ "v": 58,
+ "name": "6.3",
  "min": 38,
- "h": "d470c529bffd7b9412e4616e1252c102b8d0115f32134bbb09f5387add3d879c",
- "size": 2843123,
+ "h": "c18b016c67a1687fea243b26cbfe9808396be818c7f5a496dacab9d5644032a4",
+ "size": 3250083,
  "apk": "",
  "news": [
-  "Термины открываются в окне, их можно отмечать: «Выучил» или «Не выучил»",
-  "Размытие под нижней панелью и за окном ответа",
-  "Настройки звука и уведомлений раскрываются по нажатию",
-  "Приложение само обновляется при входе, если есть интернет"
+  "Новая эмблема и название: УТЦ. Эмблема собирается при входе",
+  "Фото в новостях доходят надёжнее и не пропадают",
+  "Старший может сбросить ожидание пароля в карточке курсанта"
  ],
- "sig": "aKFIgSPr6I1arkDFiSWntSpVhlAeJ9M7etrXW2Kaix90h77cjzxo0EYdgBwzwufscxRdIEsoKg94lB1i7V3bpbCngo2m1b8L1pk5lsTxoqByeyRZTCXN/zuHxqSzycngDtdNAV7hk0WdbqSBaL/6qmu7sYq0zXMXxK4gPqgFIWZeOBaaLKfvgmlTzVA6NL0kmAHchieaCg3Dnj0UXNyUNebIdATTtXoo/z6V7i9cgYDm3GvNbgG3XF9qg+RmByxnpDnaQ/IHhvqbUJ2uihkexw9F4pUTOwIooUGzIxpvACdy4oaQ1d3s2HzFJujazyOLEii+7Ukhimf1x/K+g1QnOg==",
- "ps": "CSVQzxr0l+oQiCCPWLNAoi+ss0IFiucVxOLL8n7w3bL92juwDGBZ9xc5EhIPBNFVCCCPwlcmpCN7ve5Lq4INS7BbZjf3MeX+nQcoYSalsJ44hlPoiSNhI7WdspBG2OSniVVM0buLgcTEBcFPi0EeELqNls8Zc9vT+ssVjBgqREs+pXrQeSFb0JyCQLVQOiuxRuWkOrFY/YGTeYZ/r0fRtc80THrVOV3t8MDLIcxekdYsjp9fa7W8aVowup4YFsefPMcXFPneS32CAU7DzLbIAUHS46l/dyWgbcQEsvT52G+t4Z0ryepBJP3uf/IVN/z3pzq393mkQ1sR7VTCzLxNYg=="
+ "sig": "aYUKfgvFuTfqNJK8N3pdGSqWqxot6z7Q4iJ6gEhvJdrFMr/5aMCiXEjoWusG3pIhhkVDMKUPKJbU05K2GfhbYPTYNjkvu01AloxUp6zsaz4fQoPkOo09DPsk94QYj4MPd4lZ5IJhkH+yjnhvvFbCHFCjnA3G0ND1PKb6+h5+epRd67F5jxfZdPPpZnX+V7SOjCAUsqq9HM07XTMVm9TQsT1tTmpsou5fk+ooe9ECBBEh2JMDI+sjSj8gli1ZuexOwXW3DonWkI4RPSX7wS0ORGQaIV29eGjqI26P9tCLpWnZMfh84C9GbnhFKADcHSVqzqFDyAJRa83JWeWLRpkNdA==",
+ "ps": "AvPnJqo/2+g5Bil5XCaJeBXE97o1tbJ3HVgHbevuH9sgJBw/m0XBIxMZsatLPBDIPkWvtttRiq/XhhJJ5fUOi/j1HY1VDmTkRwp6SiuCHroy7oSDLvy/1k6C+NKDNrpRW1C4Q9OEm7zxLLWP+R3em1xJ5599XfGAQERSF2698QUlZfSssLryDs1RvN+ag8UkEMc4PiigQAb4exk9wcc9KBzdrLBN6omVBG2Vqt5Fc5XNHg5IKu1B8b0pd7rvpqq2pQNBrlGZlXR2Du5cu+T/uBj7cJy1FCNqeo8zb0MD0235soMcNH7H23HY6zB6z+l8pel6EVADKfPdfAqa0Jo7bw=="
 }
