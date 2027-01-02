@@ -1,0 +1,30 @@
+Success
+Status: ok
+TotalTime: 2666
+== память
+        TOTAL    47127     9920     3332    27739    94824    31638    22873     4268
+            Graphics:        0                              0
+           TOTAL PSS:    47127            TOTAL RSS:    94824       TOTAL SWAP PSS:    27739
+== журнал
+01-02 15:47:58.281  1017  1017 I Choreographer: Skipped 44 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:01.597  3731  3731 I Choreographer: Skipped 64 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:02.168  3731  3731 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:04.115  3731  3731 I Choreographer: Skipped 115 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:04.749  3731  3731 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:17.442  1453  1453 I Choreographer: Skipped 101 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:24.627  3731  3731 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:27.886  3731  3731 I Choreographer: Skipped 38 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:29.549  3731  3731 I Choreographer: Skipped 31 frames!  The application may be doing too much work on its main thread.
+01-02 15:48:40.030  5458  5484 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-02 15:48:48.046  5867  5882 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+Total frames rendered: 121
+Janky frames: 121 (100.00%)
+Janky frames (legacy): 62 (51.24%)
+50th percentile: 109ms
+90th percentile: 750ms
+95th percentile: 1000ms
+99th percentile: 2450ms
+50th gpu percentile: 4950ms
+90th gpu percentile: 4950ms
+95th gpu percentile: 4950ms
+99th gpu percentile: 4950ms
