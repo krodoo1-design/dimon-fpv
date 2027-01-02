@@ -1,15 +1,15 @@
 {
- "v": 51,
- "name": "5.6",
+ "v": 52,
+ "name": "5.7",
  "min": 38,
- "h": "4673a7de7a5d99d046e2add9cad92bfdafd88165630bbe84869ea1a8f683cecd",
- "size": 2685897,
+ "h": "5b9d968777bbd3a704d4520cb0d61b1f7caf1e6280efe807886cd2cc62ac0f47",
+ "size": 2773279,
  "apk": "",
  "news": [
-  "Приложение быстрее запускается и плавнее работает",
-  "Ответы и окна открываются без рывков",
-  "Исправлены ошибки"
+  "Окно ответа подстраивается под размер текста",
+  "Ответ закрывается плавно и возвращается в свою карточку",
+  "Кнопка поиска закрывает клавиатуру"
  ],
- "sig": "fjyyDYloOIanyKNzqWc0t7L7mmk+azwbAo582J+DLTzNr2ztP0233i726VUmYq3cpkZo69TSufV5xNadAQp/cclEuIRKQCVpFPxnSr01s6q056eaxwCECfEZaAqIFyScWvjjeF0btfBszO9YnOSsN2WWQZivmfUub6TOHaSECFtCvkX+Xti8knAyzqCQeaxS4n8zo/NTGUjUqD6r7fdYLVs6Or6CNPT87W+ca0TSA84ltihuDWn4hois7t9X42OpCb5sTIN7HuVCznpaniGXo17urLLRjSiYb+Cycrp9estbrHdrhIYBgy6Bg2hHk/CwtbqUAvnACW01pzTuK15y4w==",
- "ps": "IPoXQWAo+FaYVm0cKyN48/nRkY/dnuUoGH7PkhPd5AmqGGxgiz7Cb5zCi74Pd/PSJ/SNIOYskQiuOFZEWRLjNDIbFkfAE3YRLq0NrZqjhvQl4B6LyJAveEyqyi9JWXKMI2GUzVxulr6RKOhF4jB+1nSKQvMbJWCxZNPwBaWow7eNYBcQuNgYjOawN/NF6iRn7HhATS54tlbaZNiR//20pOXkVRJOOtscxicfthyZGdWIyHvn4oOD7z3l7AYZLnvoiPXAN+JAidDiZ8AMj3ufBdwYIolxvvzvqxwGsiZ4xFuZyauu4SOpuPbGSk+QtQexCUF5JHN6NuvEEuZTVXP9Zw=="
+ "sig": "EGyPkbHCkTo4o4WgFKwUlyROVlNbnT+BLF6/4f2IAnnVj0BHhA0yP6K/lq6aLgi0NvfG560spcQYiE63AiUlOC+7rew5Z6NHTE1gy2R8I0Rpw8l6CsADpjvacNq9h1i0M7nBagH5g10m2wJ0MX7kBdSBqoAphRpliuAcyvvcqcYBXQIScef16FASfUH23fiJJOks+OW3W6BgBhRt0EhgPx5uFZbMNX459PVwqJMXaP5GWUkrMGBKM0hSPPVxR3isKStcHgTu9QOpCN3M9Ml7lmwdYUSwwXynBMaQqUMqglLCu/M+8x0FQFDopUYePUt9zvvVP0nnyrXZuEmrinmWzA==",
+ "ps": "H1+kfWuJJdZKRmkQBidoJlF9pdFtFU4CZd8Y7q7Tiq1LSy8uXgkwh5EW9NdmjMr12Dv6xpLqmAJkAb7M5pPhyN3yVOT1EfVMrM7onfC2bfMx3hx0sWc23VkP2t00FRU54owxVr6acl/Tb17oVPLtxuvEDg02JjyrrNy1MY9NfT5UPISWK3T+n0jMzXAu5ngB8eFUth+rdwnbT6tgp6JNXuqNHJ9ruWTEsQxP0OAIaL5w3dYoDW2DLo+HEY4QwnwDi8AAM5u94hiem10AZoRZvx2wLM9criOUg5vF4uCIj6RKY7tqu0k6MCDeQnWV+b2lyvPSEjyZ/sYp44NIlQpPBw=="
 }
