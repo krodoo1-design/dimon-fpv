@@ -1,16 +1,14 @@
 {
- "v": 59,
- "name": "6.4",
+ "v": 60,
+ "name": "6.5",
  "min": 38,
- "h": "31a4640a7fd94eb8319ff1178d312dee90165b330c745214115f9b33631f2085",
- "size": 3527208,
+ "h": "1158c667e389749fb1d399c5b159c54591c3648ed67ba6ccf9f3dde4a8ef696d",
+ "size": 3614340,
  "apk": "",
  "news": [
-  "Экран загрузки с эмблемой УТЦ, сборка эмблемы быстрее и по всей шапке",
-  "Новый зимний дизайн: снежный лес, лёд и снег на карточках",
-  "Важные сообщения открываются отдельным окном",
-  "Можно поставить новый значок и название «УТЦ» на экран телефона"
+  "Вход в панель по общему паролю для всех, кому дан доступ",
+  "Зимний фон шапки: цельная картинка без размытия"
  ],
- "sig": "hbAU86VAjTLSq7Do/S7L41GNJXFFJOim8KpZaqLe7U4jum8FZRlmsTZ0x4KZJ8hKz0sIfWAwVXsX661I+k+fHwxljeAb5bZpZJDxWQJiJBkX6DUqMlijgAObP1YfPyzaJjHNqtww/Ab+8BAmxjdRLNXwO4cZ6g5cVimNqkAqpP5DrzX/Y92j19agm1MFE3t7jYB3bkn5P7gniiS9nX+Ju40jlwOtXOiRcgYiw8BUNAUf6APIPS2VjtppDy1AUDOSHAYDYHqz6u0hmeHg+zf4GbmB8mfFgHvDBzcsygIeAgi89vkcf2uw8RvSYBePB1PzNSJU+wyF22ztApGAjAw1YQ==",
- "ps": "E3MFweLFT9v30dzvBJ7I2e+kxqMjDCfLiSgr8OKLY8Y5sxv+5BZFGZauoon+Fav16rwQ/Zl0E+mg03wnQa/4Run035p+jgCwd/w5XWWEGCPHLSmvx0kZIWGILQOx0usfh8GKXdiyeVbM5hYxDZbiN9PPSkGPL2iGVVC7XgpDwlEFK1LrJXW9/fIbudD9vlJ2nvm0aj1uRet/nD84flCdObx5qH0EA2B6hYCeZO/hQFDPbcylwDyp0Tvru6JZUPCukzwrG50TxXseUV+9TatN7RF5wS0m07FpXPShGJVb2OI3V7gM8bcniAD3oPWYaYGz/VS181LBct/mvnevp3nRdw=="
+ "sig": "gXNg8Kv6W8Oh7/xnfjYaoI/TZKpAwfUy71pDBOEz3rkUq6xsF4AjsWoEaBjlaZ5ttrc66XUvW1lYktCHUaIV7HcNvd7fXkWx2N5pwBkuVwDswV8NGKq2fsmTGFwdermeTbl8o/bTtDZAftBa2KRVIKqvH1IynRGLazYEuolf5O5pl9EdjOkLutMytU2BZpuDXKZzZYvgVBwoSTnVludDolvIsLIzFCveXgcsdtg6jxCjL+lvKJhk4wFGesFqyI07Wbr3btnMEGWdQeIHdyC+siTlXGniNcWyi74S3TEKbsz7eXHzDtV96AiSH6rx+SXK7fAVCMvZEhX43Alv6J5kLQ==",
+ "ps": "GWq1xf0CPPHU9sDVxlieijnHBQFZUbL6UvYlPlsNDrSbpX8ZE3/fVlIKvYGouu1zvL8pC6JckfePOpneAVkTHAYNK4bC/6BXB3MtfmZUu7Fd1roriQR+3nzUmKvmmYPIHpzZ5uf5Ie9vsXRzqqebv0Sapa85GVzALzFTgMQNsuAID65c2V5YfrPUeAk3qoKWbC1TXDbeJu2GgAPgFWkmx7YxKvdQK7ukJAcAw9TVzUgq5waX2H/rk/2XfXG5wgr5+tpwrBve+XgYS2eEmE/jKK6dEyg7pomA+RnyNEDUHmRX1gWZlOll5wtmyca/OAA5CiTQSCCjpWGwehsVgzTQvw=="
 }
