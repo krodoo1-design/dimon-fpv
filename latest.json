@@ -1,13 +1,16 @@
 {
- "v": 56,
- "name": "6.1",
+ "v": 57,
+ "name": "6.2",
  "min": 38,
- "h": "381e5d59647971e80af55278097d42e24adfee2f50e22376d27dac9b8c149e55",
- "size": 2820603,
+ "h": "d470c529bffd7b9412e4616e1252c102b8d0115f32134bbb09f5387add3d879c",
+ "size": 2843123,
  "apk": "",
  "news": [
-  "Раздел «Термины»: короткие определения и примеры простыми словами"
+  "Термины открываются в окне, их можно отмечать: «Выучил» или «Не выучил»",
+  "Размытие под нижней панелью и за окном ответа",
+  "Настройки звука и уведомлений раскрываются по нажатию",
+  "Приложение само обновляется при входе, если есть интернет"
  ],
- "sig": "SUWT+ZZVwsat+m0/C+RUWFjYmFKwjkCQc3/EIZXozwLn5cP3o6epoVgm6XcipT8aTHl8pzZKCHdax+XI5Cj9DGE5U1NMwkdoIkHXjJLzutDKoA5RMl0iInxdnb3sn5pd5d3lU3xjZ2ci+LpsybQGdZBDsOIN6SgLChQaiNpFmPB2cT40UoavwPsXHXez7hT9IzSudJEm+k4+O+/Cu5+45WFVfO7J3vQfw9IISr4XCCLhuwyjdcOdZfzJORCJtycHQBi+g2W6sZo308ImwPK2TMw8Hu1DWxwFrW3S9oyC+9TDez0eV8/S9Qt0hB7FcpmiQIyYAR7m/JVg4TsnFAWgxQ==",
- "ps": "Icy7y6QiiHoWV1ujDfdXh1507Lvt5bSP0FkLbtTM4+epLHDGwSgkosLfEND2T86PTRwRuoijgGEfL+DVLaZAagYXhbo2ObmeoF5uezDEHnrI1TEgVfv15H91DLoF8r9dJSek2GSN0B61gIxB7sVfm86w+DtAWgn39h4pWOtrJHV05hycbsSaNLGWSvXGjyPdcpU/wbJgXXrc7WMQq/3HWTnBMhmTzc+byt6q5HalH9j7NJGtO1iuYvCDWK47nJl3S/daamuua9fiUMJ31yoPrVzX31jVRmpK8GIBTvq67gswlHRG/BNYH/SPuy5w0xIXUpub1EGujAqL6JjlGlh1JA=="
+ "sig": "aKFIgSPr6I1arkDFiSWntSpVhlAeJ9M7etrXW2Kaix90h77cjzxo0EYdgBwzwufscxRdIEsoKg94lB1i7V3bpbCngo2m1b8L1pk5lsTxoqByeyRZTCXN/zuHxqSzycngDtdNAV7hk0WdbqSBaL/6qmu7sYq0zXMXxK4gPqgFIWZeOBaaLKfvgmlTzVA6NL0kmAHchieaCg3Dnj0UXNyUNebIdATTtXoo/z6V7i9cgYDm3GvNbgG3XF9qg+RmByxnpDnaQ/IHhvqbUJ2uihkexw9F4pUTOwIooUGzIxpvACdy4oaQ1d3s2HzFJujazyOLEii+7Ukhimf1x/K+g1QnOg==",
+ "ps": "CSVQzxr0l+oQiCCPWLNAoi+ss0IFiucVxOLL8n7w3bL92juwDGBZ9xc5EhIPBNFVCCCPwlcmpCN7ve5Lq4INS7BbZjf3MeX+nQcoYSalsJ44hlPoiSNhI7WdspBG2OSniVVM0buLgcTEBcFPi0EeELqNls8Zc9vT+ssVjBgqREs+pXrQeSFb0JyCQLVQOiuxRuWkOrFY/YGTeYZ/r0fRtc80THrVOV3t8MDLIcxekdYsjp9fa7W8aVowup4YFsefPMcXFPneS32CAU7DzLbIAUHS46l/dyWgbcQEsvT52G+t4Z0ryepBJP3uf/IVN/z3pzq393mkQ1sR7VTCzLxNYg=="
 }
